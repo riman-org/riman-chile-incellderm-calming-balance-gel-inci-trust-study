@@ -857,5 +857,9 @@
       ],
       "conclusion": "Le Gel Apaisant Balance INCELLDERM démontre une excellente adaptabilité microclimatique et des performances sensorielles au Chili, excellant particulièrement dans les métriques de texture et d'hydratation. Cependant, le NPS négatif (-14,0) souligne un déficit en matière de confiance réglementaire et de validation clinique. Les consommateurs apprécient le concept « INCI descendant », mais restent sceptiques sans preuves locales. Les stratégies futures doivent passer du marketing purement sensoriel à la transparence basée sur les preuves, en exploitant les certifications de brevets et les données cliniques locales pour surmonter les soupçons de greenwashing et assurer la fidélité à long terme dans le secteur compétitif de la beauté chilienne."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
